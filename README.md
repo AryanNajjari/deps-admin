@@ -1,16 +1,23 @@
-# React + Vite
+# 🛠️ Admin Knowledge Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the private administrative dashboard for the **Company Chatbot** system. It allows administrators to manage the knowledge base used by the RAG (Retrieval-Augmented Generation) engine.
 
-Currently, two official plugins are available:
+## 🚀 Features
+- **Document Management:** View a real-time list of all files currently stored in the vector database.
+- **Department-Specific Uploads:** Upload `.txt` files directly to specific departments (HR, Finance, Engineering).
+- **Data Cleanup:** Delete outdated or incorrect documents with a single click.
+- **Syncing:** Changes made here are immediately reflected in the Chatbot's responses.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🏗️ Architecture
+This portal serves as the **Frontend Controller** in a multi-app ecosystem:
+- **Frontend:** React (Vite) hosted on Vercel.
+- **Backend:** Node.js (Express) hosted on Render.
+- **Database:** Supabase (Vector Store).
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## 🛠️ Setup & Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/AryanNajjari/deps-admin.git](https://github.com/AryanNajjari/deps-admin.git)
